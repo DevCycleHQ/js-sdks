@@ -340,14 +340,14 @@
         "minimatch@^9.0.3": "^11.0.8",
         "minimatch@^9.0.4": "^11.0.8",
         "minimatch@^7.4.9": "^11.0.8",
-        "glob": "^14.0.8",
         "cross-spawn@^6.0.5": "^6.0.10",
         "cross-spawn@^7.0.0": "^7.1.2",
         "cross-spawn@^7.0.1": "^7.1.2",
         "cross-spawn@^7.0.2": "^7.1.2",
         "cross-spawn@^7.0.3": "^7.1.2",
         "cross-spawn@^7.0.6": "^7.1.2",
-        "test-exclude@^6.0.0": "^8.0.0"
+        "glob@10.3.10": "^14.0.8",
+        "glob@^10.3.10": "^14.0.8"
     },
     "config": {
         "commitizen": {
