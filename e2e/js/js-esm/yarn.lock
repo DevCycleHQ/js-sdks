@@ -34,28 +34,28 @@ __metadata:
   linkType: hard
 
 "@devcycle/js-client-sdk@file:../../../dist/sdk/js::locator=e2e-js-esm%40workspace%3A.":
-  version: 1.47.11
-  resolution: "@devcycle/js-client-sdk@file:../../../dist/sdk/js#../../../dist/sdk/js::hash=7a5772&locator=e2e-js-esm%40workspace%3A."
+  version: 1.47.13
+  resolution: "@devcycle/js-client-sdk@file:../../../dist/sdk/js#../../../dist/sdk/js::hash=7151f4&locator=e2e-js-esm%40workspace%3A."
   dependencies:
-    "@devcycle/types": "npm:1.32.8"
+    "@devcycle/types": "npm:1.32.10"
     fetch-retry: "npm:^5.0.6"
     lodash: "npm:^4.17.21"
     ua-parser-js: "npm:^1.0.40"
     uuid: "npm:^11.1.1"
-  checksum: 10/bbd636a92fd724821a73fa59d1cf88ddc5f8575d967e402936ffa485e3a2d7726e2b249dd39cd25bbc0d60881d9269f9dd79b86ddd417855311ac127a93311a5
+  checksum: 10/c5589014477431b23cda75166f58ad58c64c57893f152c47d5901c7f8ae44fa43b10efc2c2652799e0829d8627cd6378b26ac98a86a734feaed53af516184199
   languageName: node
   linkType: hard
 
 "@devcycle/types@file:../../../dist/lib/shared/types::locator=e2e-js-esm%40workspace%3A.":
-  version: 1.32.8
-  resolution: "@devcycle/types@file:../../../dist/lib/shared/types#../../../dist/lib/shared/types::hash=882919&locator=e2e-js-esm%40workspace%3A."
+  version: 1.32.10
+  resolution: "@devcycle/types@file:../../../dist/lib/shared/types#../../../dist/lib/shared/types::hash=c2e756&locator=e2e-js-esm%40workspace%3A."
   dependencies:
     class-transformer: "npm:0.5.1"
     class-validator: "npm:0.14.1"
     iso-639-1: "npm:^2.1.15"
     lodash: "npm:^4.17.21"
     reflect-metadata: "npm:^0.1.14"
-  checksum: 10/c9924798341abf5b46c4e60a2162e9ed0fdc286efaaf692869f3628b36a1d64d296cd1f64c537a284c84ef589d88ffa41e3eecd0d56a54a640e0e84627990b25
+  checksum: 10/1782bc0427a952d11e9254f778a9ad14646981a6a8b64865a93f8b3736526ebd9b766c686cc6f1e071eca8fdcf82fe1fcf543226ff149461363c037b025088d3
   languageName: node
   linkType: hard
 
@@ -2971,15 +2971,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lru-cache@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "lru-cache@npm:6.0.0"
-  dependencies:
-    yallist: "npm:^4.0.0"
-  checksum: 10/fc1fe2ee205f7c8855fa0f34c1ab0bcf14b6229e35579ec1fd1079f31d6fc8ef8eb6fd17f2f4d99788d7e339f50e047555551ebd5e434dda503696e7c6591825
-  languageName: node
-  linkType: hard
-
 "make-fetch-happen@npm:^13.0.0":
   version: 13.0.0
   resolution: "make-fetch-happen@npm:13.0.0"
@@ -3902,13 +3893,11 @@ __metadata:
   linkType: hard
 
 "semver@npm:^7.3.4, semver@npm:^7.3.5":
-  version: 7.6.0
-  resolution: "semver@npm:7.6.0"
-  dependencies:
-    lru-cache: "npm:^6.0.0"
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
   bin:
     semver: bin/semver.js
-  checksum: 10/1b41018df2d8aca5a1db4729985e8e20428c650daea60fcd16e926e9383217d00f574fab92d79612771884a98d2ee2a1973f49d630829a8d54d6570defe62535
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
   languageName: node
   linkType: hard
 
